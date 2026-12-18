@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:53:42Z",
+  "generated_at": "2026-12-18T11:58:27Z",
   "island_count": 9,
   "islands": [
     {
@@ -8,17 +8,17 @@
       "region": "aegean",
       "lat": 37.263,
       "lon": 23.158,
-      "updated_at": "2026-12-18T03:53:08Z",
+      "updated_at": "2026-12-18T11:57:48Z",
       "sst": {
-        "value_c": 17.58,
+        "value_c": 17.44,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 5.8,
+        "air_temp_c": 5.9,
         "wind_speed_kn": 2.1,
         "wind_gust_kn": 3.3,
-        "wind_dir_deg": 360.0,
+        "wind_dir_deg": 5.0,
         "weather_code": 0,
         "wave_height_m": 0.1,
         "wave_period_s": 3.55
@@ -40,7 +40,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=17.58C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=17.44C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -65,17 +65,17 @@
       "region": "aegean",
       "lat": 37.15,
       "lon": 24.5,
-      "updated_at": "2026-12-18T03:53:25Z",
+      "updated_at": "2026-12-18T11:58:08Z",
       "sst": {
-        "value_c": 16.91,
+        "value_c": 16.8,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 10.1,
+        "air_temp_c": 10.2,
         "wind_speed_kn": 2.6,
         "wind_gust_kn": 4.9,
-        "wind_dir_deg": 333.0,
+        "wind_dir_deg": 343.0,
         "weather_code": 0,
         "wave_height_m": 0.16,
         "wave_period_s": 3.65
@@ -97,7 +97,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=16.91C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=16.8C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -122,17 +122,17 @@
       "region": "aegean",
       "lat": 36.74,
       "lon": 24.43,
-      "updated_at": "2026-12-18T03:53:27Z",
+      "updated_at": "2026-12-18T11:58:10Z",
       "sst": {
-        "value_c": 17.23,
+        "value_c": 17.09,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 9.7,
-        "wind_speed_kn": 1.8,
+        "air_temp_c": 9.5,
+        "wind_speed_kn": 1.9,
         "wind_gust_kn": 5.4,
-        "wind_dir_deg": 328.0,
+        "wind_dir_deg": 336.0,
         "weather_code": 0,
         "wave_height_m": 0.16,
         "wave_period_s": 3.85
@@ -154,7 +154,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=17.23C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=17.09C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -179,17 +179,17 @@
       "region": "aegean",
       "lat": 36.3932,
       "lon": 25.4615,
-      "updated_at": "2026-12-18T03:53:29Z",
+      "updated_at": "2026-12-18T11:58:13Z",
       "sst": {
-        "value_c": 17.75,
+        "value_c": 17.73,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
         "air_temp_c": 12.5,
         "wind_speed_kn": 4.4,
         "wind_gust_kn": 11.5,
-        "wind_dir_deg": 322.0,
+        "wind_dir_deg": 328.0,
         "weather_code": 0,
         "wave_height_m": 0.38,
         "wave_period_s": 3.75
@@ -211,7 +211,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=17.75C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=17.73C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -236,17 +236,17 @@
       "region": "aegean",
       "lat": 36.4349,
       "lon": 28.2176,
-      "updated_at": "2026-12-18T03:53:31Z",
+      "updated_at": "2026-12-18T11:58:15Z",
       "sst": {
-        "value_c": 19.89,
+        "value_c": 19.58,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
         "air_temp_c": 14.4,
-        "wind_speed_kn": 7.7,
+        "wind_speed_kn": 7.6,
         "wind_gust_kn": 14.2,
-        "wind_dir_deg": 286.0,
+        "wind_dir_deg": 285.0,
         "weather_code": 0,
         "wave_height_m": 0.44,
         "wave_period_s": 4.3
@@ -268,7 +268,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=19.89C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=19.58C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -293,17 +293,17 @@
       "region": "aegean",
       "lat": 37.0853,
       "lon": 25.1487,
-      "updated_at": "2026-12-18T03:53:33Z",
+      "updated_at": "2026-12-18T11:58:18Z",
       "sst": {
-        "value_c": 17.46,
+        "value_c": 17.48,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 10.6,
-        "wind_speed_kn": 2.1,
+        "air_temp_c": 10.7,
+        "wind_speed_kn": 2.3,
         "wind_gust_kn": 5.1,
-        "wind_dir_deg": 41.0,
+        "wind_dir_deg": 42.0,
         "weather_code": 0,
         "wave_height_m": 0.26,
         "wave_period_s": 3.7
@@ -325,7 +325,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=17.46C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=17.48C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -350,17 +350,17 @@
       "region": "ionian",
       "lat": 38.175,
       "lon": 20.565,
-      "updated_at": "2026-12-18T03:53:35Z",
+      "updated_at": "2026-12-18T11:58:20Z",
       "sst": {
-        "value_c": 18.07,
+        "value_c": 17.87,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
         "air_temp_c": 4.7,
-        "wind_speed_kn": 1.7,
+        "wind_speed_kn": 2.2,
         "wind_gust_kn": 5.1,
-        "wind_dir_deg": 297.0,
+        "wind_dir_deg": 255.0,
         "weather_code": 0,
         "wave_height_m": 0.12,
         "wave_period_s": 3.5
@@ -382,7 +382,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=18.07C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=17.87C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -407,17 +407,17 @@
       "region": "ionian",
       "lat": 39.6243,
       "lon": 19.9217,
-      "updated_at": "2026-12-18T03:53:37Z",
+      "updated_at": "2026-12-18T11:58:23Z",
       "sst": {
-        "value_c": 17.28,
+        "value_c": 17.34,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 10.9,
-        "wind_speed_kn": 2.9,
+        "air_temp_c": 11.3,
+        "wind_speed_kn": 3.1,
         "wind_gust_kn": 4.5,
-        "wind_dir_deg": 86.0,
+        "wind_dir_deg": 90.0,
         "weather_code": 3,
         "wave_height_m": 0.08,
         "wave_period_s": 3.5
@@ -439,7 +439,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=17.28C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=17.34C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -464,17 +464,17 @@
       "region": "ionian",
       "lat": 37.787,
       "lon": 20.899,
-      "updated_at": "2026-12-18T03:53:39Z",
+      "updated_at": "2026-12-18T11:58:25Z",
       "sst": {
-        "value_c": 18.28,
+        "value_c": 18.22,
         "source": "cmems",
-        "time": "2026-12-17T00:00:00Z"
+        "time": "2026-12-18T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 7.9,
-        "wind_speed_kn": 3.5,
+        "air_temp_c": 7.5,
+        "wind_speed_kn": 3.4,
         "wind_gust_kn": 6.0,
-        "wind_dir_deg": 264.0,
+        "wind_dir_deg": 260.0,
         "weather_code": 2,
         "wave_height_m": 0.14,
         "wave_period_s": 3.6
@@ -496,7 +496,7 @@
         {
           "name": "cmems",
           "ok": true,
-          "message": "sst=18.28C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+          "message": "sst=18.22C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
         },
         {
           "name": "poseidon",
@@ -525,7 +525,7 @@
     {
       "name": "cmems",
       "ok": true,
-      "message": "sst=17.58C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
+      "message": "sst=17.44C from SST_MED_SST_L4_NRT_OBSERVATIONS_010_004_a_V2"
     },
     {
       "name": "poseidon",
