@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:05:07Z",
+  "generated_at": "2026-12-24T00:01:10Z",
   "island_count": 9,
   "islands": [
     {
@@ -8,20 +8,20 @@
       "region": "aegean",
       "lat": 37.263,
       "lon": 23.158,
-      "updated_at": "2026-12-23T13:04:39Z",
+      "updated_at": "2026-12-23T22:33:14Z",
       "sst": {
         "value_c": 17.29,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 13.0,
-        "wind_speed_kn": 2.1,
-        "wind_gust_kn": 1.6,
-        "wind_dir_deg": 56.0,
-        "weather_code": 3,
-        "wave_height_m": 0.52,
-        "wave_period_s": 5.25
+        "air_temp_c": 13.6,
+        "wind_speed_kn": 2.6,
+        "wind_gust_kn": 6.2,
+        "wind_dir_deg": 287.0,
+        "weather_code": 45,
+        "wave_height_m": 0.58,
+        "wave_period_s": 5.35
       },
       "climate": {
         "anomaly_c": null,
@@ -35,7 +35,7 @@
         {
           "name": "openmeteo",
           "ok": true,
-          "message": "168h forecast, sst=17.9"
+          "message": "168h forecast, sst=17.3"
         },
         {
           "name": "cmems",
@@ -65,20 +65,20 @@
       "region": "aegean",
       "lat": 37.15,
       "lon": 24.5,
-      "updated_at": "2026-12-23T13:04:52Z",
+      "updated_at": "2026-12-24T00:00:54Z",
       "sst": {
         "value_c": 16.79,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 15.2,
-        "wind_speed_kn": 3.6,
-        "wind_gust_kn": 11.9,
-        "wind_dir_deg": 193.0,
+        "air_temp_c": 16.8,
+        "wind_speed_kn": 7.2,
+        "wind_gust_kn": 19.0,
+        "wind_dir_deg": 186.0,
         "weather_code": 3,
-        "wave_height_m": 0.7,
-        "wave_period_s": 5.35
+        "wave_height_m": 0.76,
+        "wave_period_s": 4.85
       },
       "climate": {
         "anomaly_c": null,
@@ -92,7 +92,7 @@
         {
           "name": "openmeteo",
           "ok": true,
-          "message": "168h forecast, sst=17.0"
+          "message": "168h forecast, sst=16.7"
         },
         {
           "name": "cmems",
@@ -122,20 +122,20 @@
       "region": "aegean",
       "lat": 36.74,
       "lon": 24.43,
-      "updated_at": "2026-12-23T13:04:54Z",
+      "updated_at": "2026-12-24T00:00:56Z",
       "sst": {
         "value_c": 16.91,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 13.3,
-        "wind_speed_kn": 2.2,
-        "wind_gust_kn": 9.3,
-        "wind_dir_deg": 170.0,
+        "air_temp_c": 15.5,
+        "wind_speed_kn": 2.6,
+        "wind_gust_kn": 13.0,
+        "wind_dir_deg": 253.0,
         "weather_code": 3,
-        "wave_height_m": 0.78,
-        "wave_period_s": 5.75
+        "wave_height_m": 0.76,
+        "wave_period_s": 5.45
       },
       "climate": {
         "anomaly_c": null,
@@ -149,7 +149,7 @@
         {
           "name": "openmeteo",
           "ok": true,
-          "message": "168h forecast, sst=17.4"
+          "message": "168h forecast, sst=17.3"
         },
         {
           "name": "cmems",
@@ -179,20 +179,20 @@
       "region": "aegean",
       "lat": 36.3932,
       "lon": 25.4615,
-      "updated_at": "2026-12-23T13:04:56Z",
+      "updated_at": "2026-12-24T00:00:58Z",
       "sst": {
         "value_c": 17.65,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 15.9,
-        "wind_speed_kn": 8.1,
-        "wind_gust_kn": 14.2,
-        "wind_dir_deg": 163.0,
-        "weather_code": 2,
-        "wave_height_m": 1.06,
-        "wave_period_s": 5.65
+        "air_temp_c": 16.9,
+        "wind_speed_kn": 10.1,
+        "wind_gust_kn": 23.5,
+        "wind_dir_deg": 155.0,
+        "weather_code": 3,
+        "wave_height_m": 1.42,
+        "wave_period_s": 5.75
       },
       "climate": {
         "anomaly_c": null,
@@ -206,7 +206,7 @@
         {
           "name": "openmeteo",
           "ok": true,
-          "message": "168h forecast, sst=18.1"
+          "message": "168h forecast, sst=18.2"
         },
         {
           "name": "cmems",
@@ -236,20 +236,20 @@
       "region": "aegean",
       "lat": 36.4349,
       "lon": 28.2176,
-      "updated_at": "2026-12-23T13:04:58Z",
+      "updated_at": "2026-12-24T00:01:00Z",
       "sst": {
         "value_c": 19.48,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 17.4,
-        "wind_speed_kn": 12.2,
-        "wind_gust_kn": 23.7,
-        "wind_dir_deg": 134.0,
-        "weather_code": 2,
-        "wave_height_m": 0.72,
-        "wave_period_s": 4.35
+        "air_temp_c": 18.6,
+        "wind_speed_kn": 14.9,
+        "wind_gust_kn": 29.0,
+        "wind_dir_deg": 129.0,
+        "weather_code": 3,
+        "wave_height_m": 1.08,
+        "wave_period_s": 4.55
       },
       "climate": {
         "anomaly_c": null,
@@ -263,7 +263,7 @@
         {
           "name": "openmeteo",
           "ok": true,
-          "message": "168h forecast, sst=19.3"
+          "message": "168h forecast, sst=19.2"
         },
         {
           "name": "cmems",
@@ -293,20 +293,20 @@
       "region": "aegean",
       "lat": 37.0853,
       "lon": 25.1487,
-      "updated_at": "2026-12-23T13:04:59Z",
+      "updated_at": "2026-12-24T00:01:02Z",
       "sst": {
         "value_c": 17.47,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 13.9,
-        "wind_speed_kn": 2.4,
-        "wind_gust_kn": 7.2,
-        "wind_dir_deg": 145.0,
+        "air_temp_c": 17.2,
+        "wind_speed_kn": 9.7,
+        "wind_gust_kn": 19.8,
+        "wind_dir_deg": 154.0,
         "weather_code": 3,
-        "wave_height_m": 0.64,
-        "wave_period_s": 5.3
+        "wave_height_m": 0.96,
+        "wave_period_s": 4.7
       },
       "climate": {
         "anomaly_c": null,
@@ -350,20 +350,20 @@
       "region": "ionian",
       "lat": 38.175,
       "lon": 20.565,
-      "updated_at": "2026-12-23T13:05:02Z",
+      "updated_at": "2026-12-24T00:01:04Z",
       "sst": {
         "value_c": 18.16,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 8.6,
-        "wind_speed_kn": 3.6,
-        "wind_gust_kn": 11.9,
-        "wind_dir_deg": 139.0,
-        "weather_code": 3,
-        "wave_height_m": 1.46,
-        "wave_period_s": 6.55
+        "air_temp_c": 8.1,
+        "wind_speed_kn": 3.9,
+        "wind_gust_kn": 12.1,
+        "wind_dir_deg": 49.0,
+        "weather_code": 61,
+        "wave_height_m": 0.66,
+        "wave_period_s": 5.0
       },
       "climate": {
         "anomaly_c": null,
@@ -407,20 +407,20 @@
       "region": "ionian",
       "lat": 39.6243,
       "lon": 19.9217,
-      "updated_at": "2026-12-23T13:05:04Z",
+      "updated_at": "2026-12-24T00:01:06Z",
       "sst": {
         "value_c": 17.54,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 13.0,
-        "wind_speed_kn": 2.4,
-        "wind_gust_kn": 4.5,
-        "wind_dir_deg": 76.0,
-        "weather_code": 3,
-        "wave_height_m": 1.32,
-        "wave_period_s": 6.8
+        "air_temp_c": 12.0,
+        "wind_speed_kn": 1.2,
+        "wind_gust_kn": 1.6,
+        "wind_dir_deg": 81.0,
+        "weather_code": 2,
+        "wave_height_m": 0.58,
+        "wave_period_s": 4.8
       },
       "climate": {
         "anomaly_c": null,
@@ -464,20 +464,20 @@
       "region": "ionian",
       "lat": 37.787,
       "lon": 20.899,
-      "updated_at": "2026-12-23T13:05:05Z",
+      "updated_at": "2026-12-24T00:01:08Z",
       "sst": {
         "value_c": 18.34,
         "source": "cmems",
         "time": "2026-12-23T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 13.9,
-        "wind_speed_kn": 8.5,
-        "wind_gust_kn": 14.6,
-        "wind_dir_deg": 150.0,
-        "weather_code": 80,
-        "wave_height_m": 1.5,
-        "wave_period_s": 6.45
+        "air_temp_c": 12.9,
+        "wind_speed_kn": 3.2,
+        "wind_gust_kn": 6.4,
+        "wind_dir_deg": 104.0,
+        "weather_code": 61,
+        "wave_height_m": 0.72,
+        "wave_period_s": 5.0
       },
       "climate": {
         "anomaly_c": null,
@@ -520,7 +520,7 @@
     {
       "name": "openmeteo",
       "ok": true,
-      "message": "168h forecast, sst=17.9"
+      "message": "168h forecast, sst=17.3"
     },
     {
       "name": "cmems",
