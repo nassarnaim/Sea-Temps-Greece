@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:31:51Z",
+  "generated_at": "2026-12-29T23:04:21Z",
   "island_count": 9,
   "islands": [
     {
@@ -8,7 +8,7 @@
       "region": "aegean",
       "lat": 37.263,
       "lon": 23.158,
-      "updated_at": "2026-12-29T14:31:11Z",
+      "updated_at": "2026-12-29T23:03:39Z",
       "sst": {
         "value_c": 16.93,
         "source": "cmems",
@@ -65,7 +65,7 @@
       "region": "aegean",
       "lat": 37.15,
       "lon": 24.5,
-      "updated_at": "2026-12-29T14:31:32Z",
+      "updated_at": "2026-12-29T23:04:00Z",
       "sst": {
         "value_c": 16.76,
         "source": "cmems",
@@ -122,7 +122,7 @@
       "region": "aegean",
       "lat": 36.74,
       "lon": 24.43,
-      "updated_at": "2026-12-29T14:31:34Z",
+      "updated_at": "2026-12-29T23:04:02Z",
       "sst": {
         "value_c": 17.03,
         "source": "cmems",
@@ -179,7 +179,7 @@
       "region": "aegean",
       "lat": 36.3932,
       "lon": 25.4615,
-      "updated_at": "2026-12-29T14:31:37Z",
+      "updated_at": "2026-12-29T23:04:05Z",
       "sst": {
         "value_c": 17.55,
         "source": "cmems",
@@ -236,7 +236,7 @@
       "region": "aegean",
       "lat": 36.4349,
       "lon": 28.2176,
-      "updated_at": "2026-12-29T14:31:39Z",
+      "updated_at": "2026-12-29T23:04:08Z",
       "sst": {
         "value_c": 19.43,
         "source": "cmems",
@@ -293,7 +293,7 @@
       "region": "aegean",
       "lat": 37.0853,
       "lon": 25.1487,
-      "updated_at": "2026-12-29T14:31:42Z",
+      "updated_at": "2026-12-29T23:04:11Z",
       "sst": {
         "value_c": 17.27,
         "source": "cmems",
@@ -350,7 +350,7 @@
       "region": "ionian",
       "lat": 38.175,
       "lon": 20.565,
-      "updated_at": "2026-12-29T14:31:44Z",
+      "updated_at": "2026-12-29T23:04:14Z",
       "sst": {
         "value_c": 17.81,
         "source": "cmems",
@@ -407,7 +407,7 @@
       "region": "ionian",
       "lat": 39.6243,
       "lon": 19.9217,
-      "updated_at": "2026-12-29T14:31:46Z",
+      "updated_at": "2026-12-29T23:04:16Z",
       "sst": {
         "value_c": 17.53,
         "source": "cmems",
@@ -464,7 +464,7 @@
       "region": "ionian",
       "lat": 37.787,
       "lon": 20.899,
-      "updated_at": "2026-12-29T14:31:48Z",
+      "updated_at": "2026-12-29T23:04:18Z",
       "sst": {
         "value_c": 17.89,
         "source": "cmems",
