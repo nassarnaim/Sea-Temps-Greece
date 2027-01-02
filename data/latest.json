@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:15:13Z",
+  "generated_at": "2027-01-02T04:49:11Z",
   "island_count": 9,
   "islands": [
     {
@@ -8,20 +8,20 @@
       "region": "aegean",
       "lat": 37.263,
       "lon": 23.158,
-      "updated_at": "2027-01-01T23:14:41Z",
+      "updated_at": "2027-01-02T04:48:35Z",
       "sst": {
         "value_c": 17.04,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 9.5,
-        "wind_speed_kn": 4.0,
-        "wind_gust_kn": 5.4,
-        "wind_dir_deg": 313.0,
-        "weather_code": 1,
-        "wave_height_m": 0.12,
-        "wave_period_s": 3.5
+        "air_temp_c": 9.3,
+        "wind_speed_kn": 2.2,
+        "wind_gust_kn": 3.9,
+        "wind_dir_deg": 10.0,
+        "weather_code": 2,
+        "wave_height_m": 0.4,
+        "wave_period_s": 3.75
       },
       "climate": {
         "anomaly_c": null,
@@ -35,7 +35,7 @@
         {
           "name": "openmeteo",
           "ok": true,
-          "message": "168h forecast, sst=16.9"
+          "message": "168h forecast, sst=17.1"
         },
         {
           "name": "cmems",
@@ -65,20 +65,20 @@
       "region": "aegean",
       "lat": 37.15,
       "lon": 24.5,
-      "updated_at": "2027-01-01T23:14:57Z",
+      "updated_at": "2027-01-02T04:48:52Z",
       "sst": {
         "value_c": 17.07,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 14.3,
-        "wind_speed_kn": 5.1,
-        "wind_gust_kn": 13.2,
-        "wind_dir_deg": 247.0,
-        "weather_code": 2,
-        "wave_height_m": 0.66,
-        "wave_period_s": 4.1
+        "air_temp_c": 15.2,
+        "wind_speed_kn": 14.0,
+        "wind_gust_kn": 26.0,
+        "wind_dir_deg": 215.0,
+        "weather_code": 3,
+        "wave_height_m": 1.32,
+        "wave_period_s": 4.6
       },
       "climate": {
         "anomaly_c": null,
@@ -122,20 +122,20 @@
       "region": "aegean",
       "lat": 36.74,
       "lon": 24.43,
-      "updated_at": "2027-01-01T23:14:59Z",
+      "updated_at": "2027-01-02T04:48:54Z",
       "sst": {
         "value_c": 17.31,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 13.6,
-        "wind_speed_kn": 12.5,
-        "wind_gust_kn": 25.7,
-        "wind_dir_deg": 247.0,
-        "weather_code": 2,
-        "wave_height_m": 1.02,
-        "wave_period_s": 4.25
+        "air_temp_c": 13.9,
+        "wind_speed_kn": 10.7,
+        "wind_gust_kn": 30.7,
+        "wind_dir_deg": 218.0,
+        "weather_code": 3,
+        "wave_height_m": 1.1,
+        "wave_period_s": 4.3
       },
       "climate": {
         "anomaly_c": null,
@@ -149,7 +149,7 @@
         {
           "name": "openmeteo",
           "ok": true,
-          "message": "168h forecast, sst=17.7"
+          "message": "168h forecast, sst=17.6"
         },
         {
           "name": "cmems",
@@ -179,20 +179,20 @@
       "region": "aegean",
       "lat": 36.3932,
       "lon": 25.4615,
-      "updated_at": "2027-01-01T23:15:01Z",
+      "updated_at": "2027-01-02T04:48:56Z",
       "sst": {
         "value_c": 17.63,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 15.1,
-        "wind_speed_kn": 10.5,
-        "wind_gust_kn": 21.6,
-        "wind_dir_deg": 247.0,
-        "weather_code": 2,
-        "wave_height_m": 1.0,
-        "wave_period_s": 4.35
+        "air_temp_c": 14.9,
+        "wind_speed_kn": 4.3,
+        "wind_gust_kn": 11.5,
+        "wind_dir_deg": 223.0,
+        "weather_code": 3,
+        "wave_height_m": 0.84,
+        "wave_period_s": 4.4
       },
       "climate": {
         "anomaly_c": null,
@@ -236,20 +236,20 @@
       "region": "aegean",
       "lat": 36.4349,
       "lon": 28.2176,
-      "updated_at": "2027-01-01T23:15:03Z",
+      "updated_at": "2027-01-02T04:48:59Z",
       "sst": {
         "value_c": 18.98,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 12.4,
+        "air_temp_c": 12.9,
         "wind_speed_kn": 2.3,
         "wind_gust_kn": 4.1,
-        "wind_dir_deg": 239.0,
-        "weather_code": 1,
-        "wave_height_m": 0.2,
-        "wave_period_s": 3.3
+        "wind_dir_deg": 185.0,
+        "weather_code": 3,
+        "wave_height_m": 0.3,
+        "wave_period_s": 4.9
       },
       "climate": {
         "anomaly_c": null,
@@ -293,20 +293,20 @@
       "region": "aegean",
       "lat": 37.0853,
       "lon": 25.1487,
-      "updated_at": "2027-01-01T23:15:05Z",
+      "updated_at": "2027-01-02T04:49:01Z",
       "sst": {
         "value_c": 17.44,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 14.4,
-        "wind_speed_kn": 7.1,
-        "wind_gust_kn": 15.4,
-        "wind_dir_deg": 235.0,
-        "weather_code": 2,
-        "wave_height_m": 0.72,
-        "wave_period_s": 3.85
+        "air_temp_c": 15.2,
+        "wind_speed_kn": 8.2,
+        "wind_gust_kn": 18.5,
+        "wind_dir_deg": 216.0,
+        "weather_code": 3,
+        "wave_height_m": 1.16,
+        "wave_period_s": 4.55
       },
       "climate": {
         "anomaly_c": null,
@@ -350,20 +350,20 @@
       "region": "ionian",
       "lat": 38.175,
       "lon": 20.565,
-      "updated_at": "2027-01-01T23:15:07Z",
+      "updated_at": "2027-01-02T04:49:03Z",
       "sst": {
         "value_c": 17.68,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 10.1,
-        "wind_speed_kn": 6.6,
-        "wind_gust_kn": 26.2,
-        "wind_dir_deg": 230.0,
-        "weather_code": 3,
-        "wave_height_m": 1.12,
-        "wave_period_s": 5.35
+        "air_temp_c": 9.8,
+        "wind_speed_kn": 4.1,
+        "wind_gust_kn": 21.6,
+        "wind_dir_deg": 245.0,
+        "weather_code": 61,
+        "wave_height_m": 1.04,
+        "wave_period_s": 5.55
       },
       "climate": {
         "anomaly_c": null,
@@ -407,20 +407,20 @@
       "region": "ionian",
       "lat": 39.6243,
       "lon": 19.9217,
-      "updated_at": "2027-01-01T23:15:09Z",
+      "updated_at": "2027-01-02T04:49:05Z",
       "sst": {
         "value_c": 17.44,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 14.2,
-        "wind_speed_kn": 4.1,
-        "wind_gust_kn": 13.2,
-        "wind_dir_deg": 177.0,
-        "weather_code": 80,
-        "wave_height_m": 1.52,
-        "wave_period_s": 5.45
+        "air_temp_c": 13.7,
+        "wind_speed_kn": 2.1,
+        "wind_gust_kn": 1.7,
+        "wind_dir_deg": 95.0,
+        "weather_code": 2,
+        "wave_height_m": 1.16,
+        "wave_period_s": 5.85
       },
       "climate": {
         "anomaly_c": null,
@@ -464,20 +464,20 @@
       "region": "ionian",
       "lat": 37.787,
       "lon": 20.899,
-      "updated_at": "2027-01-01T23:15:11Z",
+      "updated_at": "2027-01-02T04:49:08Z",
       "sst": {
         "value_c": 17.87,
         "source": "cmems",
         "time": "2027-01-01T00:00:00Z"
       },
       "conditions": {
-        "air_temp_c": 14.3,
-        "wind_speed_kn": 5.9,
-        "wind_gust_kn": 9.9,
-        "wind_dir_deg": 212.0,
+        "air_temp_c": 14.5,
+        "wind_speed_kn": 3.5,
+        "wind_gust_kn": 7.4,
+        "wind_dir_deg": 218.0,
         "weather_code": 3,
-        "wave_height_m": 1.08,
-        "wave_period_s": 5.05
+        "wave_height_m": 1.24,
+        "wave_period_s": 5.6
       },
       "climate": {
         "anomaly_c": null,
@@ -520,7 +520,7 @@
     {
       "name": "openmeteo",
       "ok": true,
-      "message": "168h forecast, sst=16.9"
+      "message": "168h forecast, sst=17.1"
     },
     {
       "name": "cmems",
